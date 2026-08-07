@@ -1,4 +1,20 @@
+.testimonials > div {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+}
+
+.testimonials > div > div {
+  flex: 1;
+  padding: 12px;
+  border-right: 1px solid #ddd;
+}
+
+.testimonials > div > div:last-child {
+  border-right: none;
+}
+
 .testimonials {
-  padding: 40px;
-  background: #f5f5f5;
+  border: 1px solid #ddd;
+  margin: 30px auto;
+  max-width: 900px;
 }
